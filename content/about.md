@@ -14,7 +14,7 @@ I'm Ben Gauger, a technology enthusiast passionate about:
 - Self-hosting
 - Automation and GitOps
 
-This blog documents my homelab journey, infrastructure projects, and technical experiments.
+This blog documents my homelab journey, infrastructure projects, and technical experiments. [Subscribe via RSS](/index.xml).
 
 ## Contact
 
